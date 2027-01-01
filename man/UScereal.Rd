@@ -55,8 +55,8 @@ UScereal
   }
 }
 \source{
-  The original data are available at
-  \url{https://lib.stat.cmu.edu/datasets/1993.expo/}.
+  The original data were available at
+  \samp{https://lib.stat.cmu.edu/datasets/1993.expo/}.
 }
 \references{
   Venables, W. N. and Ripley, B. D. (2002)

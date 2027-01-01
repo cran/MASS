@@ -1,7 +1,5 @@
 # Korean translation for R MASS package
 # Recommended/MASS/po/R-ko.po
-# Maintainer: Brian Ripley <ripley@stats.ox.ac.uk>
-# Copyright (C) 1995-2013 The R Core Team
 # This file is distributed under the same license as the R MASS package.
 # R Development Translation Team - Korean
 # Chel Hee Lee <gnustats@korea.gnu.org>, 2013.

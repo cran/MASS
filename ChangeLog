@@ -1,5 +1,11 @@
 
-7.3-66 	(unreleased)
+7.3-67 (released 2027-01-01)
+	Add support for offset terms to the predict() method for polr().
+	Change legacy email address in LICENCE.note
+	Remove spurious copyright claim in po/R-ko.po
+	UScereal.Rd: disable dead StatLib URL.
+
+7.3-66 	(released 2026-07-15)
 	man/OME.Rd: correct the range of 'ID'.  Reported by Donald Tang.
 	tests/polr.R: replace .Label by levels, twice
 

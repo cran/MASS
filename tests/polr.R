@@ -48,3 +48,14 @@ house.plr <- polr(Sat ~ Cont, weights = Freq, data = housing)
 pr <- profile(house.plr)
 plot(pr)
 
+## offset() was unsupported in polr()
+library(MASS)
+mt <- mtcars
+mt$gearO <- factor(mt$gear, ordered = TRUE)
+mt$off <- 0.1 * mt$mpg
+fit <- polr(gearO ~ wt + offset(off), data = mt)
+predict(fit, newdata = mt, type = "probs")
+stopifnot(all.equal(predict(fit, newdata = mt, type = "probs"), fitted(fit)))
+I <- 10:1
+stopifnot(all.equal(predict(fit, newdata = mt[I,], type = "probs"),
+                    fitted(fit)[I,]))

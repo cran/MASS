@@ -219,7 +219,8 @@ predict.polr <- function(object, newdata, type=c("class","probs"), ...)
     if(missing(newdata)) Y <- object$fitted
     else {
         newdata <- as.data.frame(newdata)
-        Terms <- delete.response(object$terms)
+        tt <- terms(object)
+        Terms <- delete.response(tt)
         m <- model.frame(Terms, newdata, na.action = function(x) x,
                          xlev = object$xlevels)
         if (!is.null(cl <- attr(Terms, "dataClasses")))
@@ -230,6 +231,9 @@ predict.polr <- function(object, newdata, type=c("class","probs"), ...)
         n <- nrow(X)
         q <- length(object$zeta)
         eta <- drop(X %*% object$coefficients)
+        ## We also need the offset, if there was one.
+        off <- model.offset(m)
+        if(length(off)) eta <- eta + off
         pfun <- switch(object$method, logistic = plogis, probit = pnorm,
                        loglog = pgumbel, cloglog = pGumbel, cauchit = pcauchy)
         cumpr <- matrix(pfun(matrix(object$zeta, n, q, byrow=TRUE) - eta), , q)

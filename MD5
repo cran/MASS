@@ -1,7 +1,7 @@
-e4d6ebe3f356bbd984876a065ad2d0d5 *ChangeLog
-abc1f42f0ecca9166d8ba1d5ea41e582 *DESCRIPTION
+a9df6c66b335a603c2079c997dbdd53c *ChangeLog
+586c1711f6dbab6c5dfa6f4a4563057d *DESCRIPTION
 35aff05a505ecf7e81e0473767794ca9 *INDEX
-c7acdc0fa828f781a0a5586ab9d4fa1b *LICENCE.note
+5a78e88cf761f73725f83647a59762e5 *LICENCE.note
 09d7d680cfa398e07d149e8724110385 *NAMESPACE
 f1baa4375c9dab6d182ede47c4ea433b *R/add.R
 36ab2d87a7ae674e37d9ac743aa6d56a *R/area.R
@@ -34,7 +34,7 @@ c00a7143684b5b3bca4c0d0288259c21 *R/mvrnorm.R
 2416ff9c2618ebc7758a075fd0856cfc *R/negbin.R
 f4deec8fd9e6c10ee006abce09a7b246 *R/negexp.R
 d46385a583ad1e374fe3470d9c9b4a7e *R/parcoord.R
-3a4c3754f9f46b4bef65b3d83b0beef0 *R/polr.R
+2cd8036b8927c22ab398bdfc885a30fd *R/polr.R
 dc943bfe2e1f589a6cfc1193da709248 *R/qda.R
 4d8329c5c96150724dadebf17fb0ff3f *R/rlm.R
 7d35a77423de76adcd49a981816c30eb *R/rms.curv.R
@@ -177,7 +177,7 @@ d59fb4bdaf0c58b26c3443c7c8c5af70 *man/Sitka.Rd
 4cabfa1e280f74cc87b27664d417fd5b *man/Sitka89.Rd
 c74d63d7d404fa5b71d94b8fa709432e *man/Skye.Rd
 84c2befbabf2142b5372b94d57aaf02b *man/Traffic.Rd
-a8ec56f9f0c0da0e1ea26a53152dc534 *man/UScereal.Rd
+66aac04b5827d35be28f563da31143bd *man/UScereal.Rd
 55e272a8527baa10a1f9da76920402ae *man/UScrime.Rd
 a07437b6e673a9e9a62ab12d4ac578ad *man/VA.Rd
 a73f6ef91062b7bd5009144b5710de5a *man/abbey.Rd
@@ -316,7 +316,7 @@ ceefe8e558dfa70a28f54fcae1ca3df0 *man/whiteside.Rd
 892c8d32d3173116cb02545293431d76 *po/R-de.po
 3efef9ff377e5a1d19fefe937a6f172c *po/R-fr.po
 8eeb83e34019a62347be0cd885cfa968 *po/R-it.po
-7877539928db25cea2b6d55838b7b338 *po/R-ko.po
+6a705bc6941442fdca195beca946be08 *po/R-ko.po
 917731589b299e74ea3438272e8f0b5c *po/R-pl.po
 d6628b6db6ed160eb389a8c15ef5e43c *src/MASS.c
 2c7b72ca038d349935bcb4f60235bcd7 *src/lqs.c
@@ -331,7 +331,7 @@ afd4f607cba7fda8ec4d22bffd88fc50 *tests/glm.nb.R
 7fea2161b12d01c8940107342815dd0e *tests/hubers.R
 763974820d624250950813c5cf19deac *tests/lme.R
 a9c0f26e1bc307fab7ddb195a5592a29 *tests/loglm.R
-06ca6c760f1844250cfa4835ee7caa79 *tests/polr.R
+5a47341a3707453988eb560fe2ec91b5 *tests/polr.R
 f4e6b3ffb6521ea7625515e2f0ae7f98 *tests/profile.R
 a23ddf89e02a02ed030e4ed5538d3430 *tests/regression.R
 51c912fb8fac4844110b52651f79a8e8 *tests/regression.Rout.save
